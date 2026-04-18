@@ -1,0 +1,2 @@
+# Smartch
+Smart Traffic Management System — A C++ simulation that models urban traffic flow across multiple intersections. Vehicles (Emergency, Public Transport, Normal, Freight) are managed using custom-built queues and priority queues with no STL. Features include traffic signal switching, accident and road closure handling, automatic vehicle promotion/cancellation, and a rerouting system. Supports three simulation modes with full statistics output.
