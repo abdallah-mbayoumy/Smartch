@@ -1,0 +1,22 @@
+CT  ID  AT  WT  XD  TYPE  INT  LN
+4 101 1 0 3 NC 1 1
+6 102 3 0 3 NC 2 1
+8 201 2 2 4 PT 1 2
+10 301 5 3 2 EV 1 1
+12 202 8 0 4 PT 2 2
+12 401 7 0 5 FV 3 1
+
+Total Vehicles: 6
+Total EV: 1
+Total PT: 2
+Total NC: 2
+Total FV: 1
+Average WT (all): 0.8
+Average WT (EV): 3.0
+Average WT (NC): 0.0
+Average XD: 3.5
+% Auto-Promoted PT: 0%
+Signal Switches: 3
+% Vehicles Canceled: 0%
+Peak Queue Length: 1
+Most Delayed Vehicle: 301 (WT = 3)

@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Smartch", "Smartch.vcxproj", "{656DC9CB-2C3C-41C3-A2FA-392CD27600CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{656DC9CB-2C3C-41C3-A2FA-392CD27600CC}.Debug|x64.ActiveCfg = Debug|x64
+		{656DC9CB-2C3C-41C3-A2FA-392CD27600CC}.Debug|x64.Build.0 = Debug|x64
+		{656DC9CB-2C3C-41C3-A2FA-392CD27600CC}.Debug|x86.ActiveCfg = Debug|Win32
+		{656DC9CB-2C3C-41C3-A2FA-392CD27600CC}.Debug|x86.Build.0 = Debug|Win32
+		{656DC9CB-2C3C-41C3-A2FA-392CD27600CC}.Release|x64.ActiveCfg = Release|x64
+		{656DC9CB-2C3C-41C3-A2FA-392CD27600CC}.Release|x64.Build.0 = Release|x64
+		{656DC9CB-2C3C-41C3-A2FA-392CD27600CC}.Release|x86.ActiveCfg = Release|Win32
+		{656DC9CB-2C3C-41C3-A2FA-392CD27600CC}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {735D6059-99B1-49BC-A0EA-5B62EBB4111C}
+	EndGlobalSection
+EndGlobal
